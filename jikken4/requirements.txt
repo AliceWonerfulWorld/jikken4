@@ -1,0 +1,4 @@
+pandas
+scikit-learn
+mecab-python3
+unidic-lite
